@@ -7,7 +7,7 @@ Tip Tracker contains a variety of features designed to help you save money.  To 
 ## Usage Guides 
 
 * [Login](https://github.com/tipsytiptracker/tiptracker/wiki/Login)
-* Budget Management
-* Budget Goal
-* Manage Pay stubs
+* [Budget Management](https://github.com/tipsytiptracker/tiptracker/wiki/Budget-Management)
+* [Budget Goal](https://github.com/tipsytiptracker/tiptracker/wiki/Budget-Goal)
+* [Manage Pay Stubs](https://github.com/tipsytiptracker/tiptracker/wiki/Manage-Pay-Stubs)
 
