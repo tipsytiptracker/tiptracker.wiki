@@ -1,4 +1,4 @@
-## Welcome to the Tip Tracker wiki!
+#### Welcome to the Tip Tracker wiki!
 
 If you're looking for an easy way to manage your income and expenses, then you've come to the right place!
 
